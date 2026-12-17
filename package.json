@@ -9,7 +9,6 @@
     "build": "node ./generate-pdf.mjs"
   },
   "dependencies": {
-    "puppeteer": "^24.0.0"
+    "puppeteer": "^26.2.0"
   }
 }
-
